@@ -12,7 +12,7 @@ missing, generates the encryption key automatically, prompts for your bot
 token and admin ID, then builds and starts everything):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<YOUR_GH_USERNAME>/<YOUR_REPO>/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/iMANDexter/Ai-bot-manager/main/install.sh | bash
 ```
 
 **Manual setup** — see [INSTALL.md](./INSTALL.md) for full details:

@@ -2,7 +2,7 @@
 # Telegram AI Manager Bot — one-line installer
 #
 # Usage on a fresh VPS:
-#   curl -fsSL https://raw.githubusercontent.com/<YOUR_GH_USERNAME>/<YOUR_REPO>/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/iMANDexter/Ai-bot-manager/main/install.sh | bash
 #
 # What this does:
 #   1. Installs Docker + Compose if missing
@@ -13,7 +13,7 @@
 #
 set -euo pipefail
 
-REPO_URL="https://github.com/<YOUR_GH_USERNAME>/<YOUR_REPO>.git"
+REPO_URL="https://github.com/iMANDexter/Ai-bot-manager.git"
 INSTALL_DIR="$HOME/ai-manager-bot"
 
 echo "==> Telegram AI Manager Bot installer"

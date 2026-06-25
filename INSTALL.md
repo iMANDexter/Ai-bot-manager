@@ -23,7 +23,7 @@ docker compose version
 ## 3. Get the code onto the VPS
 
 ```bash
-git clone <your-repo-url> ai-manager-bot
+git clone https://github.com/iMANDexter/Ai-bot-manager.git ai-manager-bot
 cd ai-manager-bot
 # (or: scp -r the project folder to the VPS, then cd into it)
 ```
